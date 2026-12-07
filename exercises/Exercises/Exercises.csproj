@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- YOUR exercises: replace every "throw new NotImplementedException()" and follow the TODOs.
+       Check your work with: dotnet test exercises/Exercises.Tests -->
+  <PropertyGroup>
+    <RootNamespace>CSharpFundamentals.Exercises</RootNamespace>
+  </PropertyGroup>
+
+</Project>

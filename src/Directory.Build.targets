@@ -1,0 +1,6 @@
+<Project>
+  <!-- Every console app under src/ gets the small shared demo menu and input helper. -->
+  <ItemGroup Condition="'$(OutputType)' == 'Exe'">
+    <Compile Include="$(MSBuildThisFileDirectory)Shared\*.cs" Link="Shared\%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

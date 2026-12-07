@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Reference solutions. Same namespace and type names as the Exercises project.
+       Run the tests against these with: dotnet test exercises/Exercises.Tests -p:UseSolutions=true -->
+  <PropertyGroup>
+    <RootNamespace>CSharpFundamentals.Exercises</RootNamespace>
+  </PropertyGroup>
+
+</Project>

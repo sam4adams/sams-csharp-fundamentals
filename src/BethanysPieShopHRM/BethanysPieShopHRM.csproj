@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The final application of the course (modules 11-14), covered by tests/BethanysPieShopHRM.Tests (module 12). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BethanysPieShopHRM.Logic\BethanysPieShopHRM.Logic.csproj" />
+  </ItemGroup>
+
+</Project>
